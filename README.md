@@ -1,6 +1,6 @@
-# Quest X-Ray Vision
+# 24 GHz mmWave Radar + WiFi Absorption Sensing, Rendered in Passthrough Mixed Reality
 
-Human X-ray vision for Meta Quest: a self-contained sensor pod on the front of the headset finds people and renders them in passthrough at their real tracked positions, including through a drywall wall, with movement trails and distance labels.
+A self-contained sensor pod on the front of a Meta Quest finds people and renders them in passthrough at their real tracked positions, including through a drywall wall, with movement trails and distance labels.
 
 ## The problem
 
